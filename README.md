@@ -47,14 +47,6 @@ My primary expertise is in the **MERN stack**, where I develop frontend interfac
 I enjoy turning ideas into practical applications, solving development challenges, and building solutions that prioritize usability, performance, and maintainability.
 
 I'm continuously improving my software engineering skills and working toward becoming a professional **Software Engineer**.
-
-- **Primary Focus:** Full-Stack Web Development
-- **Frontend:** React.js, JavaScript, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Database:** MongoDB
-- **Authentication:** Firebase Authentication
-- **Development Approach:** Clean Code, Reusable Components, Responsive Design
-
 ---
 
 ## Technical Skills
