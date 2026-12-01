@@ -1,123 +1,163 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png" alt="Mehedi Robi — Aspiring Software Engineer" width="100%" />
+  <img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png" alt="Mehedi Hasan Robi - Developer Banner" width="100%" />
 
-<h1>Mehedi Robi</h1>
+  <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&height=32&lines=Aspiring+Software+Engineer;Full-Stack+Web+Developer;Building+reliable%2C+maintainable%2C+user-focused+software" alt="Aspiring Software Engineer · Full-Stack Web Developer" />
+  <h1>Mehedi Hasan Robi</h1>
 
-<p>
-  Dhaka, Bangladesh &nbsp;·&nbsp;
-  <a href="tel:+8801336458100">+880 1336 458100</a> &nbsp;·&nbsp;
-  <a href="mailto:mehedirobidev@gmail.com">mehedirobidev@gmail.com</a>
-</p>
+  <h3>MERN Stack Developer | Aspiring Software Engineer</h3>
 
-<p>
-  <a href="https://github.com/mehedirobi" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mehedirobi/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
-  <a href="mailto:mehedirobidev@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=550&height=35&lines=Building+Modern+Full-Stack+Applications;Turning+Ideas+Into+Real-World+Solutions;Writing+Clean+%26+Maintainable+Code;Always+Learning%2C+Building+%26+Improving" alt="Animated developer introduction" />
 
-<p>
-  <img src="https://img.shields.io/badge/Open_to-Entry--Level_%26_Junior_Software_Engineer_Roles-238636?style=flat-square" alt="Open to entry-level and junior Software Engineer roles" />
-</p>
+  <br />
+
+  <p>
+    <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-161B22?style=flat-square&logo=googlemaps&logoColor=58A6FF" alt="Location" />
+    <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-161B22?style=flat-square&logo=code&logoColor=58A6FF" alt="Focus" />
+  </p>
+
+  <br />
+
+  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/mehedirobii/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mehedirobidev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+
+  <br />
+  <br />
+
+  <img src="https://komarev.com/ghpvc/?username=mehedirobi&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## About Me
 
-Computer Science & Technology graduate and aspiring Software Engineer who builds full-stack web applications end to end. I work with **React** and **Tailwind CSS** on the frontend, **Node.js** and **Express.js** on the backend, and **MongoDB** and **Firebase Authentication** for data and user accounts, connected through REST APIs.
+I'm **Mehedi Hasan Robi**, a developer with a background in Computer Science and Technology, focused on building modern, responsive, and functional web applications.
 
-I care about clean, maintainable code and dependable user experiences, and I'm looking for an entry-level Software Engineer role where I can contribute to real-world software and keep growing.
+My primary expertise is in the **MERN stack**, where I develop frontend interfaces using React.js and Tailwind CSS, build backend applications with Node.js and Express.js, and manage data using MongoDB.
+
+I enjoy turning ideas into practical applications, solving development challenges, and building solutions that prioritize usability, performance, and maintainability.
+
+I'm continuously improving my software engineering skills and working toward becoming a professional **Software Engineer**.
+
+- **Primary Focus:** Full-Stack Web Development
+- **Frontend:** React.js, JavaScript, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB
+- **Authentication:** Firebase Authentication
+- **Development Approach:** Clean Code, Reusable Components, Responsive Design
 
 ---
 
 ## Technical Skills
 
-<table>
-  <tr>
-    <td width="190"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript_(ES6+)-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React.js-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
-      <img src="https://img.shields.io/badge/Next.js_(Basics)-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js (Basics)" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Responsive_Design-161B22?style=flat-square" alt="Responsive Design" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/REST_APIs-161B22?style=flat-square" alt="REST APIs" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Database & Auth</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Firebase_Auth-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase Authentication" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools & Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=00C7B7" alt="Netlify" />
-      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Core Concepts</b></td>
-    <td>
-      Authentication & Authorization · Role-Based Access Control · CRUD Operations · REST API Integration · Full-Stack Application Development
-    </td>
-  </tr>
-</table>
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="JavaScript, HTML5 and CSS3" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="React, Tailwind CSS and Vite" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" />
+</p>
+
+### Database & Authentication
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase&theme=dark" alt="MongoDB and Firebase" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Netlify and Vercel" />
+</p>
+
+### Core Concepts
+
+<p>
+  <img src="https://img.shields.io/badge/REST%20API%20Development-161B22?style=flat-square&logo=fastapi&logoColor=58A6FF" alt="REST API Development" />
+  <img src="https://img.shields.io/badge/Authentication%20%26%20Authorization-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Authentication and Authorization" />
+  <img src="https://img.shields.io/badge/CRUD%20Operations-161B22?style=flat-square" alt="CRUD Operations" />
+  <img src="https://img.shields.io/badge/Responsive%20Design-161B22?style=flat-square&logo=responsive&logoColor=58A6FF" alt="Responsive Design" />
+  <img src="https://img.shields.io/badge/Role--Based%20Access-161B22?style=flat-square" alt="Role Based Access Control" />
+</p>
 
 ---
 
-## What I Do
+## Featured Projects
 
-- **Build responsive interfaces** with reusable, maintainable React components
-- **Design and develop REST APIs** with Node.js, Express.js, and MongoDB
-- **Implement secure authentication**, protected routes, and role-based access
-- **Integrate APIs and manage application data** across the full stack
-- **Ship and deploy** complete applications with Git-based workflows
+I enjoy building full-stack applications that solve practical problems and demonstrate real-world development skills.
 
----
-
-## Currently Learning
-
-- Data structures and problem-solving
-- Software engineering fundamentals and clean, maintainable architecture
-- Backend development and database concepts
-- Next.js beyond the basics
-
----
-
-## Contact
+Explore my portfolio to discover selected projects, source code, technical implementations, and live demos.
 
 <div align="center">
 
-Open to entry-level and Junior Software Engineer opportunities.
+  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Explore%20My%20Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+  </a>
 
-<a href="mailto:mehedirobidev@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/mehedirobi/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
-<a href="https://github.com/mehedirobi" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mehedirobi&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedirobi&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" />
+
+  <br />
+
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm open to professional opportunities, collaboration, and connecting with developers who enjoy building meaningful software.
+
+<div align="center">
+
+  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/mehedirobii/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+
+  <a href="mailto:mehedirobidev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Send%20a%20Message-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+
+  <br />
+  <br />
+
+  <p>
+    <i>Building today. Improving every day.</i>
+  </p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" width="100%" alt="Footer decoration" />
 
 </div>
