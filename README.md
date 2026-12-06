@@ -1,10 +1,10 @@
  <div align="center">
 
-  <img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png" alt="Mehedi Hasan Robi - Software Engineer" width="100%" />
+  <img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png" alt="Mehedi Robi - Software Engineer" width="100%" />
 
   <br />
 
-  <h1>Mehedi Hasan Robi</h1>
+  <h1>Mehedi Robi</h1>
 
   <h3>Aspiring Software Engineer</h3>
 
@@ -40,7 +40,7 @@
 
 ## About Me
 
-I'm **Mehedi Hasan Robi**, an aspiring Software Engineer with a background in Computer Science and Technology and a strong interest in building practical software solutions.
+I'm **Mehedi Robi**, an aspiring Software Engineer with a background in Computer Science and Technology and a strong interest in building practical software solutions.
 
 I have hands-on experience developing modern web applications using JavaScript and technologies such as React.js, Node.js, Express.js, and MongoDB. My development experience includes building responsive user interfaces, developing RESTful APIs, implementing authentication, and working with databases.
 
