@@ -1,81 +1,164 @@
 
+<!-- ============================================ -->
+<!--             PROFILE HEADER                   -->
+<!-- ============================================ -->
+
 <div align="center">
 
-  <img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png" alt="Mehedi Robi - Aspiring Software Engineer" width="100%" />
-
-  <h1>Mehedi Robi</h1>
-
-  <h3>Aspiring Software Engineer</h3>
-
-  <p>
-    Building modern web applications with clean code, thoughtful design, and practical solutions.
-  </p>
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=520&height=35&lines=Frontend+%26+Full-Stack+Development;Building+Practical+Software+Solutions;Learning%2C+Building+%26+Improving" alt="Animated introduction" />
+  <img src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png"
+       alt="Mehedi Robi - Developer Banner"
+       width="100%" />
 
   <br />
 
-  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2389FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mehedirobii/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mehedirobidev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=55&lines=Hi%2C+I'm+Mehedi+Robi+%F0%9F%91%8B;Aspiring+Software+Engineer"
+       alt="Animated name and introduction" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=BC8CFF&center=true&vCenter=true&repeat=true&width=650&height=35&lines=Frontend+Developer;Full-Stack+Web+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Code"
+       alt="Animated developer roles" />
 
   <br /><br />
 
-  <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-161B22?style=flat-square&logo=googlemaps&logoColor=58A6FF" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-161B22?style=flat-square&logo=code&logoColor=58A6FF" alt="Focus" />
+  <p>
+    <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2563EB?style=for-the-badge&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/mehedirobii/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/💼_LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:mehedirobidev@gmail.com">
+      <img src="https://img.shields.io/badge/✉️_Email-Get_In_Touch-EA4335?style=for-the-badge&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
-  <br /><br />
+  <br />
 
-  <img src="https://komarev.com/ghpvc/?username=mehedirobi&label=Profile%20Views&color=2389FF&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mehedirobi&label=PROFILE+VIEWS&color=58A6FF&style=for-the-badge" alt="Profile views" />
 
 </div>
 
+<br />
+
+<!-- ============================================ -->
+<!--                  ABOUT ME                    -->
+<!-- ============================================ -->
+
+## `$ whoami`
+
+```javascript
+const mehedi = {
+  name: "Mehedi Robi",
+  role: "Aspiring Software Engineer",
+  location: "Dhaka, Bangladesh",
+  education: "Computer Science & Technology",
+
+  interests: [
+    "Software Engineering",
+    "Frontend Development",
+    "Full-Stack Development",
+    "Problem Solving"
+  ],
+
+  currentlyWorkingWith: [
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+
+  mindset: "Learn. Build. Improve. Repeat."
+};
+```
+
+I am an aspiring Software Engineer passionate about building modern, responsive, and user-focused web applications.
+
+I enjoy transforming ideas into functional software, developing clean user interfaces, integrating APIs, implementing authentication, and working with databases.
+
+Currently, I am strengthening my software engineering fundamentals through hands-on projects, continuous learning, and practical problem-solving.
+
 ---
 
-## About Me
+<!-- ============================================ -->
+<!--                 TECH STACK                   -->
+<!-- ============================================ -->
 
-I'm **Mehedi Robi**, an aspiring Software Engineer from Bangladesh with a background in Computer Science and Technology.
+## `$ tech-stack`
 
-I enjoy building practical, user-focused web applications and turning ideas into functional software. My experience includes developing responsive frontend interfaces, implementing authentication systems, integrating REST APIs, and working with databases.
+### Languages
 
-- 💻 Interested in **Frontend & Full-Stack Development**.
-- ⚛️ Working with **JavaScript, React.js, Node.js, and Express.js**.
-- 🛠️ Building real-world projects and improving my engineering fundamentals.
-- 📚 Continuously learning software development, problem-solving, and system design.
-- 🎯 Focused on growing into a professional Software Engineer.
-
----
-
-## Tech Stack
-
-**Languages & Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,vite&theme=dark" alt="JavaScript, HTML, CSS, React, Tailwind CSS and Vite" />
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+    <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+    <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3" />
+  </a>
 </p>
 
-**Backend & Database**
+### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="Node.js, Express.js, MongoDB and Firebase" />
+<p align="left">
+  <a href="https://react.dev/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=react" width="45" alt="React" />
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind CSS" />
+  </a>
+  <a href="https://vite.dev/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vite" width="45" alt="Vite" />
+  </a>
 </p>
 
-**Tools & Development Environment**
+### Backend & Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Netlify and Vercel" />
+<p align="left">
+  <a href="https://nodejs.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js" />
+  </a>
+  <a href="https://expressjs.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=express" width="45" alt="Express.js" />
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB" />
+  </a>
+  <a href="https://firebase.google.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=firebase" width="45" alt="Firebase" />
+  </a>
 </p>
 
-**Core Concepts**
+### Tools & Platforms
+
+<p align="left">
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=git" width="45" alt="Git" />
+  </a>
+  <a href="https://github.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code" />
+  </a>
+  <a href="https://www.postman.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman" />
+  </a>
+  <a href="https://www.netlify.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=netlify" width="45" alt="Netlify" />
+  </a>
+  <a href="https://vercel.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vercel" width="45" alt="Vercel" />
+  </a>
+</p>
+
+### Core Development Concepts
 
 <p>
-  <img src="https://img.shields.io/badge/REST%20APIs-161B22?style=flat-square&logo=fastapi&logoColor=58A6FF" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/REST%20API-161B22?style=flat-square&logo=fastapi&logoColor=58A6FF" alt="REST API" />
   <img src="https://img.shields.io/badge/Firebase%20Authentication-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase Authentication" />
   <img src="https://img.shields.io/badge/CRUD%20Operations-161B22?style=flat-square" alt="CRUD Operations" />
   <img src="https://img.shields.io/badge/Responsive%20Design-161B22?style=flat-square" alt="Responsive Design" />
@@ -84,28 +167,72 @@ I enjoy building practical, user-focused web applications and turning ideas into
 
 ---
 
-## Featured Projects
+<!-- ============================================ -->
+<!--                PROJECTS                      -->
+<!-- ============================================ -->
 
-Some of my projects where I apply my development skills and explore practical software solutions.
+## `$ featured-projects`
 
-| Project | Description | Technologies |
-|:--|:--|:--|
-| **GadgetGoods** | Electronics e-commerce platform with product discovery, cart, wishlist, and authentication. | React, Firebase, Tailwind CSS |
-| **Khelaro** | Sports turf booking platform with customer, owner, and admin workflows. | React, Node.js, MongoDB |
-| **UrbanFix** | Civic issue reporting platform for local infrastructure problems. | React, JavaScript, Tailwind CSS |
-| **PawMart** | Pet adoption and supplies portal. | React, Firebase, Tailwind CSS |
+A selection of practical applications I've built while exploring modern web development.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🛒 GadgetGoods
+
+Electronics e-commerce platform featuring product discovery, filtering, shopping cart, wishlist, and authentication.
+
+**Tech:** React · Firebase · Tailwind CSS
+
+    </td>
+    <td width="50%" valign="top">
+
+### ⚽ Khelaro
+
+Sports turf booking platform designed around customer, turf owner, and administrator workflows.
+
+**Tech:** React · Node.js · MongoDB
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🏙️ UrbanFix
+
+Civic issue reporting platform for identifying and reporting infrastructure problems.
+
+**Tech:** React · JavaScript · Tailwind CSS
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🐾 PawMart
+
+Pet adoption and supplies portal connecting users with pet-related services.
+
+**Tech:** React · Firebase · Tailwind CSS
+
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
   <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-2389FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
   </a>
 
 </div>
 
 ---
 
-## GitHub Analytics
+<!-- ============================================ -->
+<!--                GITHUB STATS                  -->
+<!-- ============================================ -->
+
+## `$ github-analytics`
 
 <div align="center">
 
@@ -121,28 +248,34 @@ Some of my projects where I apply my development skills and explore practical so
 
 ---
 
-## Connect With Me
+<!-- ============================================ -->
+<!--                  CONNECT                     -->
+<!-- ============================================ -->
 
-I'm open to professional opportunities, meaningful collaborations, and connecting with developers who enjoy building useful software.
+## `$ connect-with-me`
+
+I'm open to professional opportunities, collaboration, and connecting with people who are passionate about technology and software development.
 
 <div align="center">
 
   <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2389FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
+
   <a href="https://www.linkedin.com/in/mehedirobii/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+
   <a href="mailto:mehedirobidev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Get%20in%20Touch-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
   <br /><br />
 
-  **Building with purpose. Learning with consistency.**
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&repeat=true&width=500&height=30&lines=Building+today.+Improving+every+day.;Always+learning.+Always+building." alt="Developer mindset" />
 
   <br /><br />
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2389FF&height=90&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:2563EB&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
