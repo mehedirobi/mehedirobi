@@ -24,11 +24,13 @@
 
 ## About Me
 
-I'm **Mehedi Robi**, a **MERN Stack Developer and Aspiring Software Engineer** from Dhaka, Bangladesh.
+I'm **Mehedi Robi**, a **MERN Stack Developer and Aspiring Software Engineer** from Dhaka, Bangladesh, with a background in Computer Science and Technology.
 
-I build modern, responsive web applications using **MongoDB, Express.js, React.js, and Node.js**, with a focus on clean code, practical solutions, and user-friendly experiences.
+I specialize in building modern, responsive, and user-friendly web applications using **MongoDB, Express.js, React.js, and Node.js**. I enjoy developing interactive frontend interfaces, building RESTful APIs, implementing authentication systems, and integrating databases to create functional full-stack solutions.
 
-I'm passionate about continuous learning, solving real-world problems, and growing as a Software Engineer.
+I'm passionate about writing clean, maintainable, and efficient code while solving real-world problems through software development. I continuously explore new technologies, strengthen my technical skills, and gain practical experience through hands-on projects.
+
+Currently, I'm focused on advancing my full-stack development skills and growing into a professional Software Engineer.
 
 ---
 
