@@ -2,7 +2,7 @@
 <div align="center">
 
   <img
-    src="https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png"
+    src="https://i.ibb.co.com/V0L2YwkQ/Mehedi-Robi-Banner-Photo.png"
     alt="Mehedi Robi - Developer Banner"
     width="100%"
   />
