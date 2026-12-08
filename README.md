@@ -1,97 +1,100 @@
  <div align="center">
 
-  <img src="https://i.ibb.co.com/V0L2YwkQ/Mehedi-Robi-Banner-Photo.png" width="100%" alt="Mehedi Robi - Developer Banner" />
+  <h1>Mehedi Robi</h1>
 
-  <br/>
+  <h3>Aspiring Software Engineer</h3>
 
-  <a href="https://github.com/mehdixun">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&height=45&lines=MERN+Stack+Developer;Aspiring+Software+Engineer;Frontend+%26+Full-Stack+Developer;Building+Modern+Web+Applications;Learning.+Building.+Improving." alt="Typing SVG" />
+  <a href="https://readme-typing-svg.herokuapp.com">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=3B82F6&center=true&vCenter=true&width=520&height=30&lines=Frontend+%26+Full-Stack+Development;Building+Modern+Web+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Working+Software" alt="Developer Roles Animation" />
   </a>
 
   <p>
-    <strong>Turning ideas into functional, scalable, and user-focused web experiences.</strong>
+    <a href="https://www.linkedin.com/in/mehedi-robi-76b38739b/">LinkedIn</a>
+    &nbsp; · &nbsp;
+    <a href="mailto:mehedirobidev@gmail.com">Email</a>
+    &nbsp; · &nbsp;
+    <a href="https://github.com/mehdixun">GitHub</a>
   </p>
 
   <p>
-    <a href="https://github.com/mehdixun">
-      <img src="https://komarev.com/ghpvc/?username=mehdixun&label=Profile%20Views&color=2563EB&style=flat" alt="Profile Views" />
-    </a>
+    <img src="https://komarev.com/ghpvc/?username=mehdixun&style=flat&color=3B82F6&label=PROFILE+VIEWS" alt="Profile Views" />
   </p>
 
 </div>
 
 ---
 
-## About Me
+### About
 
-I'm **Mehedi Robi**, a **MERN Stack Developer and Aspiring Software Engineer** from Dhaka, Bangladesh, with a background in Computer Science and Technology.
+I'm **Mehedi Robi**, an aspiring Software Engineer based in Dhaka, Bangladesh, with a background in Computer Science & Technology.
 
-I specialize in building modern, responsive, and user-friendly web applications using **MongoDB, Express.js, React.js, and Node.js**. I enjoy developing interactive frontend interfaces, building RESTful APIs, implementing authentication systems, and integrating databases to create functional full-stack solutions.
+I build responsive, user-focused web applications and enjoy working across the frontend and backend. My experience includes developing interactive interfaces, building RESTful APIs, implementing authentication, and integrating databases.
 
-I'm passionate about writing clean, maintainable, and efficient code while solving real-world problems through software development. I continuously explore new technologies, strengthen my technical skills, and gain practical experience through hands-on projects.
+I focus on writing clean, maintainable code, understanding how systems work, and turning practical ideas into functional software.
 
-Currently, I'm focused on advancing my full-stack development skills and growing into a professional Software Engineer.
+Currently, I'm strengthening my full-stack development skills and exploring modern web architecture with Next.js.
 
 ---
 
-## Tech Stack
+### Technologies
 
-**Frontend Development**
+**Frontend**
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" alt="Frontend Technologies" />
 </p>
 
-**Backend Development & Database**
+**Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" alt="Backend and Database Technologies" />
 </p>
 
-**Tools & Workflow**
+**Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Development Tools" />
 </p>
 
 ---
 
+### Selected Projects
 
-## GitHub Statistics
+| Project | Overview |
+|:--|:--|
+| [GadgetGoods](https://github.com/mehdixun) | Full-stack e-commerce platform for electronics and gadgets. |
+| [Khelaro](https://github.com/mehdixun) | Turf booking platform for managing sports facility reservations. |
+| [UrbanFix](https://github.com/mehdixun) | Local service platform concept connecting users with service providers. |
+| [ToyVerse](https://github.com/mehdixun) | Toy shopping application focused on product discovery and e-commerce. |
+
+---
+
+### GitHub Activity
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehdixun&show_icons=true&hide_border=true&theme=transparent&title_color=3B82F6&icon_color=3B82F6&text_color=9CA3AF&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehdixun&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=9CA3AF&rank_icon=github" alt="GitHub Overview" />
 
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mehdixun&hide_border=true&theme=transparent&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdixun&layout=compact&hide_border=true&theme=transparent&title_color=3B82F6&text_color=9CA3AF" alt="Most Used Languages" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mehdixun&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=9CA3AF&dates=9CA3AF" alt="Contribution Streak" />
 
 </div>
 
 ---
 
-## Connect With Me
-
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/mehedi-robi-76b38739b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mehedirobi">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://x.com/mehedirobii">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:mehedirobidev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <sub>Dhaka, Bangladesh · Open to Software Engineering Opportunities</sub>
 
   <br/><br/>
 
-  <p><i>"Build with purpose. Learn continuously. Improve every day."</i></p>
+  <a href="mailto:mehedirobidev@gmail.com">Let's Connect</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mehedi-robi-76b38739b/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/mehdixun">GitHub</a>
+
+  <br/><br/>
+
+  <sub>Building with purpose. Improving through practice.</sub>
 
 </div>
