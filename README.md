@@ -8,10 +8,10 @@
 
   <br /><br />
 
-  <h1>Hi, I'm Mehedi Robi 👋</h1>
+  <h1>Hi There, I'm Mehedi Robi</h1>
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=45&lines=Aspiring+Software+Engineer;MERN+Stack+Developer;Frontend+Developer;Full-Stack+Web+Developer"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=45&lines=MERN+Stack+Developer;Full-Stack+Web+Developer;Aspiring+Software+Engineer"
     alt="Professional Role Animation"
   />
 
@@ -49,13 +49,13 @@
 
 ## `$ whoami`
 
-I'm **Mehedi Robi**, an aspiring Software Engineer from Dhaka, Bangladesh, with a background in Computer Science and Technology.
+I'm **Mehedi Robi**, a **MERN Stack Developer and Aspiring Software Engineer** from Dhaka, Bangladesh, with a background in Computer Science and Technology.
 
-I enjoy building modern, responsive, and user-focused web applications. My experience includes developing interactive frontend interfaces, integrating REST APIs, implementing authentication systems, and working with databases.
+I specialize in building modern, responsive, and user-friendly web applications using **MongoDB, Express.js, React.js, and Node.js**. I enjoy developing interactive frontend interfaces, building RESTful APIs, implementing authentication systems, and integrating databases to create functional full-stack solutions.
 
-I'm particularly interested in frontend and full-stack development. I focus on writing clean, maintainable code, solving practical problems, and continuously improving my software engineering skills through hands-on projects.
+I'm passionate about writing clean, maintainable, and efficient code while solving real-world problems through software development. I continuously explore new technologies, strengthen my technical skills, and gain practical experience through hands-on projects.
 
-Currently, I'm expanding my technical knowledge and working toward becoming a professional Software Engineer.
+Currently, I'm focused on advancing my full-stack development skills and growing into a professional Software Engineer.
 
 ---
 
