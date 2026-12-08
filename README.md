@@ -83,7 +83,7 @@ Currently, I'm focused on advancing my full-stack development skills and growing
   <a href="https://github.com/mehdixun">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://x.com/mehedirobi01">
+  <a href="https://x.com/mehedirobii">
     <img src="https://img.shields.io/badge/X-Follow-000000?style=flat&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="mailto:mehedirobidev@gmail.com">
