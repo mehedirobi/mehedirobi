@@ -1,11 +1,11 @@
  <div align="center">
 
-  <img src="https://i.ibb.co.com/JRWP9PF6/Banner-img-mehedirobi.png" width="100%" alt="Mehedi Robi - Developer Banner" />
+  <img src="https://i.ibb.co.com/V0L2YwkQ/Mehedi-Robi-Banner-Photo.png" width="100%" alt="Mehedi Robi - Developer Banner" />
 
   <br/>
 
   <a href="https://github.com/mehdixun">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&height=45&lines=Aspiring+Software+Engineer;Frontend+%26+Full-Stack+Developer;Building+Modern+Web+Applications;Learning.+Building.+Improving." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&height=45&lines=MERN+Stack+Developer;Aspiring+Software+Engineer;Frontend+%26+Full-Stack+Developer;Building+Modern+Web+Applications;Learning.+Building.+Improving." alt="Typing SVG" />
   </a>
 
   <p>
@@ -24,15 +24,11 @@
 
 ## About Me
 
-I'm **Mehedi Robi**, an aspiring Software Engineer from Dhaka, Bangladesh, currently pursuing a Diploma in Computer Science & Technology.
+I'm **Mehedi Robi**, a **MERN Stack Developer and Aspiring Software Engineer** from Dhaka, Bangladesh.
 
-I enjoy building modern web applications, solving real-world problems, and continuously improving my software development skills.
+I build modern, responsive web applications using **MongoDB, Express.js, React.js, and Node.js**, with a focus on clean code, practical solutions, and user-friendly experiences.
 
-- Currently exploring **Next.js** and modern web architecture.
-- Building full-stack applications using the **MERN ecosystem**.
-- Interested in clean code, reusable components, and scalable application architecture.
-- Focused on strengthening JavaScript fundamentals and problem-solving skills.
-- Always learning, experimenting, and building new things.
+I'm passionate about continuous learning, solving real-world problems, and growing as a Software Engineer.
 
 ---
 
@@ -41,7 +37,7 @@ I enjoy building modern web applications, solving real-world problems, and conti
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" alt="Frontend Technologies" />
 </p>
 
 **Backend Development & Database**
@@ -53,23 +49,11 @@ I enjoy building modern web applications, solving real-world problems, and conti
 **Tools & Workflow**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development Tools" />
 </p>
 
 ---
 
-## Featured Projects
-
-Here are some of the projects I'm working on to improve my practical software development skills.
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **GadgetGoods** | A full-stack e-commerce platform for electronics and gadgets. | React, Node.js, Express, MongoDB |
-| **Khelaro** | A turf booking platform designed to simplify sports facility reservations. | React, Tailwind CSS |
-| **UrbanFix** | A web application project focused on local service solutions. | JavaScript, React |
-| **ToyVerse** | A web application project focused on toy products and shopping experiences. | React, JavaScript |
-
----
 
 ## GitHub Statistics
 
