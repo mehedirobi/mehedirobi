@@ -33,10 +33,10 @@ Currently, I'm improving my full-stack development skills, exploring Next.js, an
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=light" alt="HTML CSS JavaScript React Next.js Tailwind Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=light" alt="HTML CSS JavaScript React Next.js Tailwind" />
 </p>
 
-`HTML5` · `CSS3` · `JavaScript ES6+` · `React.js` · `Next.js` · `Tailwind CSS` · `Bootstrap`
+`HTML5` · `CSS3` · `JavaScript ES6+` · `React.js` · `Next.js` · `Tailwind CSS` ·
 
 **Backend & Database**
 
@@ -44,15 +44,15 @@ Currently, I'm improving my full-stack development skills, exploring Next.js, an
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=light" alt="Node.js Express MongoDB Firebase" />
 </p>
 
-`Node.js` · `Express.js` · `MongoDB` · `Mongoose` · `Firebase Authentication` · `REST APIs`
+`Node.js` · `Express.js` · `MongoDB` · `Firebase Authentication` · `REST APIs`
 
 **Tools & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Git GitHub VS Code Postman Figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Git GitHub VS Code Figma" />
 </p>
 
-`Git` · `GitHub` · `VS Code` · `Postman` · `Figma`
+`Git` · `GitHub` · `VS Code` · `Figma`
 
 ---
 
@@ -70,9 +70,6 @@ Currently, I'm improving my full-stack development skills, exploring Next.js, an
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://github.com/mehdixun">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   &nbsp;
   <a href="https://x.com/mehedirobii">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
