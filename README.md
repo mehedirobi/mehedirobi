@@ -33,10 +33,10 @@ Currently, I'm improving my full-stack development skills, exploring Next.js, an
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=light" alt="HTML CSS JavaScript React Next.js Tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=light" alt="HTML CSS JavaScript React Next.js Tailwind" />
 </p>
 
-`HTML5` · `CSS3` · `JavaScript ES6+` · `React.js` · `Next.js` · `Tailwind CSS` ·
+`HTML5` · `CSS3` · `JavaScript ES6+` · `React.js` · `Next.js` · `Tailwind CSS`
 
 **Backend & Database**
 
@@ -49,7 +49,7 @@ Currently, I'm improving my full-stack development skills, exploring Next.js, an
 **Tools & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Git GitHub VS Code Figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Git GitHub VS Code Figma" />
 </p>
 
 `Git` · `GitHub` · `VS Code` · `Figma`
