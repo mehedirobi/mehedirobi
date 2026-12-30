@@ -1,52 +1,59 @@
 <div align="center">Mehedi Robi
-Aspiring Software Engineer
-Dhaka, Bangladesh  ·  +8801336458100  ·  mehedirobidev@gmail.com
+Aspiring Software Engineer · Full-Stack Web Developer
 
-GitHub  ·  LinkedIn  ·  Portfolio
-</div>Career Objective
-Aspiring Software Engineer with a background in Computer Science & Technology and hands-on experience building responsive web applications and RESTful APIs. Familiar with frontend and backend development, database integration, and authentication workflows. Focused on problem-solving, writing clean and maintainable code, and continuously strengthening software engineering skills. Seeking an opportunity to contribute to real-world products within a collaborative engineering team.
-Technical Skills
-Category	Skills
-Frontend	HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, Next.js (Basic), Responsive Design
-Backend	Node.js, Express.js, RESTful APIs
-Database & Authentication	MongoDB, Firebase Authentication
-Core Concepts	CRUD Operations, API Integration, Authentication, Authorization, Role-Based Access Control
-Tools & Platforms	Git, GitHub, VS Code, Netlify, Vercel
+Building practical, responsive web applications with modern JavaScript technologies.
+
+Portfolio · GitHub · LinkedIn · Email
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=30&lines=Learning+%26+building+every+day;Turning+ideas+into+web+applications;Focused+on+clean+and+maintainable+code" alt="Developer focus" /></div>About Me
+I'm Mehedi Robi, an aspiring Software Engineer from Dhaka, Bangladesh, with a background in Computer Science & Technology.
+
+I enjoy building full-stack web applications and solving practical problems through software. My current focus is the JavaScript ecosystem, especially React-based frontend development and Node.js backend development.
+- Developing responsive interfaces and reusable React components.
+- Building REST APIs and integrating databases and authentication.
+- Improving my understanding of application architecture and software engineering practices.
+- Continuously learning through hands-on projects.
+Technologies & Tools
+Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js and Tailwind CSS" />
+</p>
+Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="Node.js, Express, MongoDB and Firebase" />
+</p>
+Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma" />
+</p>
+Core skills: JavaScript (ES6+), React.js, Next.js (basic), Tailwind CSS, Node.js, Express.js, MongoDB, Firebase Authentication, REST APIs, Git and GitHub.
 Featured Projects
-Khelaro — Turf Booking Platform
-Live Website
+GadgetGoods
+A full-stack electronics and gadgets e-commerce application featuring product discovery, search and filtering, cart, wishlist, authentication, deals and pre-orders.
 
-Tech Stack: React.js, Node.js, Express.js, MongoDB, Firebase
-- Built a full-stack booking platform for turf discovery, reservations, and time-slot management.
-- Developed customer and owner dashboards with role-based access control.
-- Created RESTful APIs and integrated MongoDB for booking and venue data management.
-UrbanFix — Civic Issue Reporting Platform
-Live Website
+React Vite Tailwind CSS Firebase Auth Node.js Express.js MongoDB
 
-Tech Stack: React.js, Node.js, Express.js, MongoDB, Firebase
-- Built a platform that enables citizens to report, track, and manage local infrastructure-related issues.
-- Integrated Firebase Authentication and protected application routes.
-- Connected the frontend to MongoDB-backed REST APIs.
-GadgetGoods — Electronics E-commerce Platform
-Live Website
+Live Demo
+Khelaro
+A turf booking platform with customer booking flows and separate owner and administrator dashboard experiences.
 
-Tech Stack: React.js, JavaScript, Tailwind CSS, Firebase
-- Developed a responsive electronics storefront with product discovery, category filtering, sorting, and product detail pages.
-- Implemented shopping cart, wishlist, and promotional features.
-- Integrated Firebase Authentication, including Google sign-in.
-Education
-Diploma in Computer Science & Technology (CST)
+React Vite Tailwind CSS Firebase Auth REST API
 
-Ahsanullah Institute of Technical & Vocational Education & Training (AITVET)
-Dhaka, Bangladesh
+Live Demo
+UrbanFix
+A civic issue reporting and tracking application designed to help people report local problems such as potholes, damaged streetlights, waste and water leakage.
 
-Expected Graduation: 2027
-Languages
-- Bengali: Native
-- English: Intermediate
+Live Demo
 GitHub Activity
-<div align="center">  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mehedirobi&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedirobi&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top programming languages" />
-  <img width="70%" src="https://streak-stats.demolab.com?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></div><div align="center">
-  <sub>Building practical solutions · Improving through consistent learning</sub>
+<div align="center">  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehedirobi&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Mehedi Robi's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedirobi&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Most used languages" />  
+
+
+  <img width="68%" src="https://streak-stats.demolab.com?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />  
+
+
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mehedirobi&bg_color=0d1117&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="GitHub contribution activity graph" /></div><div align="center">Open to learning, collaboration, and software development opportunities.
+
+Portfolio · LinkedIn · Email
+
+<sub>Build with purpose. Learn continuously. Improve through practice.</sub>
 </div>
