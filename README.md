@@ -1,59 +1,67 @@
-<div align="center">Mehedi Robi
-Aspiring Software Engineer · Full-Stack Web Developer
+<div align="center">
 
-Building practical, responsive web applications with modern JavaScript technologies.
+<img src="./assets/header.svg" width="100%" alt="Mehedi Robi, Aspiring Software Engineer and Full-Stack Developer" />
 
-Portfolio · GitHub · LinkedIn · Email
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=30&lines=Learning+%26+building+every+day;Turning+ideas+into+web+applications;Focused+on+clean+and+maintainable+code" alt="Developer focus" /></div>About Me
-I'm Mehedi Robi, an aspiring Software Engineer from Dhaka, Bangladesh, with a background in Computer Science & Technology.
+<p><a href="https://mehedirobi-portfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/mehedirobi"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mehedirobi/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:mehedirobidev@gmail.com"><b>Email</b></a></p>
 
-I enjoy building full-stack web applications and solving practical problems through software. My current focus is the JavaScript ecosystem, especially React-based frontend development and Node.js backend development.
-- Developing responsive interfaces and reusable React components.
-- Building REST APIs and integrating databases and authentication.
-- Improving my understanding of application architecture and software engineering practices.
-- Continuously learning through hands-on projects.
-Technologies & Tools
-Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js and Tailwind CSS" />
-</p>
-Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="Node.js, Express, MongoDB and Firebase" />
-</p>
-Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma" />
-</p>
-Core skills: JavaScript (ES6+), React.js, Next.js (basic), Tailwind CSS, Node.js, Express.js, MongoDB, Firebase Authentication, REST APIs, Git and GitHub.
-Featured Projects
-GadgetGoods
-A full-stack electronics and gadgets e-commerce application featuring product discovery, search and filtering, cart, wishlist, authentication, deals and pre-orders.
+</div>
 
-React Vite Tailwind CSS Firebase Auth Node.js Express.js MongoDB
+## About Me
 
-Live Demo
-Khelaro
-A turf booking platform with customer booking flows and separate owner and administrator dashboard experiences.
+I'm an aspiring Software Engineer from Dhaka, Bangladesh, with a background in Computer Science & Technology. I build full-stack web applications with **React, Node.js, Express and MongoDB**.
 
-React Vite Tailwind CSS Firebase Auth REST API
+- 🧩 I build responsive interfaces, REST APIs and authentication flows.
+- 🌱 I'm currently learning Next.js beyond the basics and strengthening data structures.
+- 🎯 I'm open to entry-level Software Engineer and Full-Stack Developer roles.
 
-Live Demo
-UrbanFix
-A civic issue reporting and tracking application designed to help people report local problems such as potholes, damaged streetlights, waste and water leakage.
+## Tech Stack
 
-Live Demo
-GitHub Activity
-<div align="center">  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehedirobi&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Mehedi Robi's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedirobi&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Most used languages" />  
+**Frontend**
 
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS" />
 
-  <img width="68%" src="https://streak-stats.demolab.com?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />  
+**Backend & Database**
 
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="Node.js, Express, MongoDB, Firebase" />
 
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mehedirobi&bg_color=0d1117&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="GitHub contribution activity graph" /></div><div align="center">Open to learning, collaboration, and software development opportunities.
+**Tools**
 
-Portfolio · LinkedIn · Email
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
 
-<sub>Build with purpose. Learn continuously. Improve through practice.</sub>
+## Featured Projects
+
+### GadgetGoods
+Electronics storefront with product search and filters, cart, wishlist, pre-orders and Firebase sign-in.
+
+`React` `Tailwind CSS` `Firebase Auth` `Node.js` `Express` `MongoDB`
+
+[Live Demo](https://gadget-goods.netlify.app/) · [Source](https://github.com/mehedirobi/gadget-goods)
+
+### Khelaro
+Turf booking platform with a player booking flow and role-based dashboards for turf owners and admins.
+
+`React` `TanStack Query` `Firebase Auth` `Node.js` `Express` `MongoDB`
+
+[Live Demo](https://khelaro-project.netlify.app/) · [Source](https://github.com/mehedirobi/khelaro)
+
+### UrbanFix
+Civic issue reporting and tracking with upvotes, status timelines, role-based dashboards and Stripe payments.
+
+`React` `TanStack Query` `Firebase Auth` `Node.js` `Express` `MongoDB` `Stripe`
+
+[Live Demo](https://urban-fix-project-01.netlify.app/) · [Source](https://github.com/mehedirobi/urbanfix)
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution graph" />
+
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" />
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages by repository" />
+
+<img src="https://streak-stats.demolab.com?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+
+<img width="100%" src="https://raw.githubusercontent.com/mehedirobi/mehedirobi/output/snake.svg" alt="Contribution snake animation" />
+
 </div>
