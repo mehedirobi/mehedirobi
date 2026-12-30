@@ -1,67 +1,95 @@
 <div align="center">
+  
+![Mehedi Robi — Aspiring Software Engineer](https://i.ibb.co.com/KxNFCjV1/Mehedi-Robi-Banner-Photo.png)
 
-<img src="./assets/header.svg" width="100%" alt="Mehedi Robi, Aspiring Software Engineer and Full-Stack Developer" />
-
-<p><a href="https://mehedirobi-portfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/mehedirobi"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mehedirobi/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:mehedirobidev@gmail.com"><b>Email</b></a></p>
-
+</div>
+<div align="center">
+  <h1>Mehedi Robi</h1>
+  <h3>Aspiring Software Engineer</h3>
+  <p>Building reliable, maintainable, and user-focused web applications.</p>
+  <p>
+    Dhaka, Bangladesh &nbsp;·&nbsp;
+    <a href="tel:+8801336458100">+8801336458100</a> &nbsp;·&nbsp;
+    <a href="mailto:mehedirobidev@gmail.com">mehedirobidev@gmail.com</a>
+  </p>
+  <p>
+    <a href="https://github.com/mehedirobi" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/mehedirobi/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
 </div>
 
 ## About Me
 
-I'm an aspiring Software Engineer from Dhaka, Bangladesh, with a background in Computer Science & Technology. I build full-stack web applications with **React, Node.js, Express and MongoDB**.
+I'm an aspiring Software Engineer and Computer Science & Technology graduate with practical experience building full-stack web applications through my own projects. I work with React and Tailwind CSS on the frontend, Node.js and Express.js on the backend, and MongoDB and Firebase Authentication for data and user accounts, connecting everything through REST APIs. I focus on clean, maintainable code and reliable applications, enjoy solving problems, and I'm looking for an entry-level Software Engineer role where I can contribute to real-world software while continuing to grow.
 
-- 🧩 I build responsive interfaces, REST APIs and authentication flows.
-- 🌱 I'm currently learning Next.js beyond the basics and strengthening data structures.
-- 🎯 I'm open to entry-level Software Engineer and Full-Stack Developer roles.
+## Technical Skills
 
-## Tech Stack
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js" width="20" height="20" alt="" />&nbsp;JavaScript (ES6+)&emsp;
+  <img src="https://skillicons.dev/icons?i=html" width="20" height="20" alt="" />&nbsp;HTML5&emsp;
+  <img src="https://skillicons.dev/icons?i=css" width="20" height="20" alt="" />&nbsp;CSS3
+</p>
 
-**Frontend**
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react" width="20" height="20" alt="" />&nbsp;React.js&emsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" width="20" height="20" alt="" />&nbsp;Next.js (Basics)&emsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" width="20" height="20" alt="" />&nbsp;Tailwind CSS&emsp;
+  Responsive Web Design
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS" />
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="20" height="20" alt="" />&nbsp;Node.js&emsp;
+  <img src="https://skillicons.dev/icons?i=express" width="20" height="20" alt="" />&nbsp;Express.js&emsp;
+  RESTful APIs
+</p>
 
-**Backend & Database**
+### Database & Authentication
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" width="20" height="20" alt="" />&nbsp;MongoDB&emsp;
+  <img src="https://skillicons.dev/icons?i=firebase" width="20" height="20" alt="" />&nbsp;Firebase Authentication
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="Node.js, Express, MongoDB, Firebase" />
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git" width="20" height="20" alt="" />&nbsp;Git&emsp;
+  <img src="https://skillicons.dev/icons?i=github" width="20" height="20" alt="" />&nbsp;GitHub&emsp;
+  <img src="https://skillicons.dev/icons?i=netlify" width="20" height="20" alt="" />&nbsp;Netlify&emsp;
+  <img src="https://skillicons.dev/icons?i=vercel" width="20" height="20" alt="" />&nbsp;Vercel&emsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="20" height="20" alt="" />&nbsp;VS Code
+</p>
 
-**Tools**
+### Core Technical Skills
+<p>
+  REST API Integration · Authentication & Authorization · Role-Based Access Control · CRUD Operations · Full-Stack Application Development
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
+## What I Do
 
-## Featured Projects
+- Build responsive and user-friendly web applications
+- Develop reusable and maintainable React components
+- Integrate REST APIs and handle application data
+- Implement authentication and protected routes
+- Develop backend APIs and CRUD functionality
+- Work with databases and full-stack application workflows
 
-### GadgetGoods
-Electronics storefront with product search and filters, cart, wishlist, pre-orders and Firebase sign-in.
+## Currently Learning
 
-`React` `Tailwind CSS` `Firebase Auth` `Node.js` `Express` `MongoDB`
+- Software engineering fundamentals
+- Data structures and problem-solving
+- Clean code and maintainable architecture
+- Backend development and database concepts
+- Building on my Next.js basics
 
-[Live Demo](https://gadget-goods.netlify.app/) · [Source](https://github.com/mehedirobi/gadget-goods)
+## Contact
 
-### Khelaro
-Turf booking platform with a player booking flow and role-based dashboards for turf owners and admins.
-
-`React` `TanStack Query` `Firebase Auth` `Node.js` `Express` `MongoDB`
-
-[Live Demo](https://khelaro-project.netlify.app/) · [Source](https://github.com/mehedirobi/khelaro)
-
-### UrbanFix
-Civic issue reporting and tracking with upvotes, status timelines, role-based dashboards and Stripe payments.
-
-`React` `TanStack Query` `Firebase Auth` `Node.js` `Express` `MongoDB` `Stripe`
-
-[Live Demo](https://urban-fix-project-01.netlify.app/) · [Source](https://github.com/mehedirobi/urbanfix)
-
-## GitHub Activity
-
+<p align="center">Open to entry-level and Junior Software Engineer opportunities.</p>
 <div align="center">
-
-<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution graph" />
-
-<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" />
-<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages by repository" />
-
-<img src="https://streak-stats.demolab.com?user=mehedirobi&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
-<img width="100%" src="https://raw.githubusercontent.com/mehedirobi/mehedirobi/output/snake.svg" alt="Contribution snake animation" />
-
+  <a href="mailto:mehedirobidev@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mehedirobi/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mehedirobi-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/mehedirobi" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
